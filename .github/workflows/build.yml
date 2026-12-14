@@ -20,4 +20,4 @@ jobs:
           context: build/patched
           file: build/patched/cloud/Dockerfile
           push: true
-          tags: docker.io/rcanast/mentorai-backend:cowork-publisher-20261215
+          tags: docker.io/rcanast/mentorai-backend:cowork-publisher-20261215-2
